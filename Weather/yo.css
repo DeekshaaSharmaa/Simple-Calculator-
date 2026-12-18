@@ -67,8 +67,6 @@ body {
     color: white;
 }
 
-/* Weather Body */
-
 .weather-body {
     display: none;
     flex-direction: column;
@@ -83,8 +81,6 @@ body {
     height: 180px;
     object-fit: contain;
 }
-
-/* Temperature and Description */
 
 .weather-box .temperature {
     font-size: 40px;
@@ -107,8 +103,6 @@ body {
     color: rgb(118, 18, 66);
     margin-left: 10px;
 }
-
-/* Humidity and Wind */
 
 .weather-detail {
     width: 100%;
@@ -138,7 +132,6 @@ body {
     font-weight: 700;
 }
 
-/* Location Not Found */
 
 .location-not-found {
     margin-top: 20px;
